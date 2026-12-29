@@ -1030,10 +1030,13 @@ class Profile:
                 profile_id = context.get_profile_id_from_page(f"{username.lower()}/")
             except QueryReturnedNotFoundException:
                 profile_id = None
-            if profile_id is not None:
+            if profile_id is not None and re.fullmatch(r"[1-9][0-9]*", profile_id):
                 profile = cls(context, {"id": profile_id, "username": username.lower()})
                 profile._obtain_metadata()
-                if profile.username == username.lower():
+                # The metadata replaces the initial node. Check both fields before returning it.
+                resolved_name = profile._node.get("username")
+                if (isinstance(resolved_name, str) and resolved_name.lower() == username.lower() and
+                        str(profile._node.get("id")) == profile_id):
                     return profile
             raise
         profile = cls(context, node)
