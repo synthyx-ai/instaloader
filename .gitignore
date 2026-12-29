@@ -1,2 +1,12 @@
 __pycache__/
 .mypy_cache/
+
+# Synthyx InstaVault
+.venv-desktop/
+/build/
+/dist/
+*.egg-info/
+session-*
+*.sqlite*
+*.part
+*.dpapi

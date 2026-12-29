@@ -1,0 +1,56 @@
+* { font-family:"Segoe UI Variable Text","Segoe UI"; font-size:14px; color:#eaf0fa; outline:none; }
+QMainWindow,QDialog,QMessageBox,QWidget#root,QToolTip { background:#101319; }
+QFrame,QLabel,QScrollArea,QStackedWidget,QScrollArea>QWidget>QWidget { background:transparent; border:0; }
+QFrame#side {background:#0a0c11;border-right:1px solid #222733}
+QFrame#card,QTableWidget,QListView,QPlainTextEdit {background:#191d26;border:1px solid #2a303d;border-radius:14px}
+QFrame#soft {background:#202632;border-radius:10px}
+QFrame#rule {background:#252a35;max-height:1px;min-height:1px}
+QLabel#brand {font-size:21px;font-weight:700}
+QLabel#title {font-size:29px;font-weight:700}
+QLabel#metric {font-size:26px;font-weight:650}
+QLabel#section {font-size:17px;font-weight:600}
+QLabel#strong {font-size:14px;font-weight:600}
+QLabel#muted {color:#9ba7bb;font-size:13px}
+QLabel#small {color:#929db1;font-size:12px}
+QLabel#eyebrow {color:#8792aa;font-size:11px;letter-spacing:1.6px;font-weight:700}
+QLabel#cyan {color:#50e2ee;font-size:13px;font-weight:600}
+QLabel#warning {color:#ffbc83}
+QLabel#badge {color:#b29aff;font-weight:600;background:#2a253e;padding:6px 11px;border-radius:8px}
+QPushButton,QComboBox,QLineEdit,QDateEdit,QSpinBox {border:1px solid #323a49;border-radius:8px;min-height:22px;padding:8px 13px;background:#222835}
+QPushButton {font-weight:600}
+QPushButton:hover {background:#30394a;border-color:#485568}
+QPushButton:pressed,QPushButton:checked {background:#21414c}
+QPushButton:focus,QLineEdit:focus,QComboBox:focus,QDateEdit:focus,QSpinBox:focus,QPlainTextEdit:focus {border-color:#4bdce9}
+QPushButton#nav {text-align:left;padding:10px 12px;border:1px solid transparent;background:transparent;color:#acb5c8;font-weight:500}
+QPushButton#nav:hover,QPushButton#link:hover {background:#1a2230}
+QPushButton#nav:checked {background:#103039;color:#62ecf5;border-color:#19414c;font-weight:600}
+QPushButton#primary {background:#50e2ee;color:#07191c;border-color:#50e2ee;padding:9px 17px}
+QPushButton#primary:hover {background:#87f4ff}
+QPushButton#link {background:transparent;border:0;color:#50e2ee;padding:5px}
+QPushButton#danger {color:#ff9f9f}
+QPushButton:disabled,QPushButton#link:disabled,QPushButton#primary:disabled {background:#1c212b;color:#708096;border-color:#282e3c}
+QComboBox,QDateEdit,QSpinBox,QLineEdit,QPlainTextEdit {background:#11151d;selection-background-color:#216073}
+QComboBox::drop-down,QDateEdit::drop-down {width:25px;border:0}
+QComboBox::down-arrow,QDateEdit::down-arrow {image:url(ARROW);width:15px;height:15px}
+QComboBox QAbstractItemView,QMenu,QCalendarWidget QWidget {background:#212733;selection-background-color:#21414c;padding:4px}
+QMenu::item {padding:8px 19px} QMenu::item:selected {background:#21414c}
+QCheckBox {spacing:9px;min-height:26px}
+QCheckBox::indicator {width:17px;height:17px;border:1px solid #495263;border-radius:5px;background:#131823}
+QCheckBox::indicator:checked {background:#50e2ee;border-color:#50e2ee;image:url(CHECK)}
+QCheckBox::indicator:hover {border-color:#50e2ee}
+QTableWidget,QListView {gridline-color:transparent;selection-background-color:#203b49;selection-color:white;padding:6px}
+QTableWidget::item {border:0;border-bottom:1px solid #262d38;padding-left:6px}
+QHeaderView::section {background:#191d26;color:#9aa6bc;border:0;padding:10px 6px;font-weight:600;font-size:12px}
+QHeaderView {background:transparent}
+QListView::item {padding:5px;border-radius:8px}
+QListView::item:hover {background:#242e3a}
+QScrollBar:vertical {width:9px;background:transparent}
+QScrollBar:horizontal {height:9px;background:transparent}
+QScrollBar::handle {background:#343d4d;border-radius:4px;min-height:26px;min-width:26px}
+QScrollBar::add-line,QScrollBar::sub-line {height:0;width:0}
+QScrollBar::add-page,QScrollBar::sub-page {background:transparent}
+QProgressBar {border:0;border-radius:4px;background:#303849;max-height:8px}
+QProgressBar::chunk {background:#50e2ee;border-radius:4px}
+QSlider::groove:horizontal {height:4px;background:#343d50;border-radius:2px}
+QSlider::handle:horizontal {width:14px;background:#50e2ee;border-radius:7px;margin:-5px 0}
+QToolTip {padding:5px;border:1px solid #424a5d}
